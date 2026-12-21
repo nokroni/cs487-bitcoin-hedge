@@ -1,0 +1,14 @@
+{
+  "id": "cs487_calibrated_last_20261211_01",
+  "freeze": "f17d4d8ac04dc0ce2ea0f8d474ef44ee78850d960c43edf481a842b9d74e1395",
+  "python": "3.11.15",
+  "numpy": "2.4.6",
+  "results": {
+    "audit.json": "9b60329f4df4b00828335a0668226b82f962018d9a7877f4a2394f0598c05fd1",
+    "coverage.csv": "d75681d52186755738032aa28e1f372bc8566b943441f4e2570b4531ae4aa250",
+    "forecasts.csv": "5a28540367b491ffd4259c95445aebba05ba81eeddc7b68bcc357ea5d2e480dd",
+    "history.csv": "8bee484d7232b28fe59d3b7b588f69740e966d322f3b0be7969a314d5c8ca826",
+    "paired.csv": "9df91d84dcf074c523d82930c142756efb9efc38d4f764abddf0f1dcdb5ba86b",
+    "weekly.csv": "739247902b33bcd52d2b499de52ef39e11f14cd341da288f2a0108a86339f531"
+  }
+}

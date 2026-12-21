@@ -1,0 +1,32 @@
+{
+  "run_id": "cs487_order_size_endpoints_20261215_01",
+  "prior_study": "cs487_account_objective_replay_20261214_01",
+  "frozen_at": "2026-12-15T05:11:11+00:00",
+  "scope": "Verification of previously observed, exploratory v22 review calculations. No new weeks, fitted multiplier or refitting.",
+  "sha256": {
+    "control_design.md": "4322b63b78ff0923992c6d23e16fdf561e299c01d4e08d1c9c0bf9f456e58eca",
+    "hedge_controls.py": "d75127b25ae5575323f35438ee24d93ff78d0062222e9945825604826993f983",
+    "check_hedge_controls.py": "7844a651d41e74a53e3fa82c9f7035ec4fdceeccaa8d45b7a8be4493a1606859",
+    "accounts/freeze.json": "67165d008687e60b35b351a44517e72be68f7c200af33fa63e9d254e6610fc03",
+    "accounts/receipt.json": "489cd24447f2a67e10929ce5ccd0876bbdcb2b9e5fb5df141f5bb507c377553f",
+    "accounts/account_weeks.csv": "2baa336960640d0473969a799495227e26db87d3c3ec1c90534885746582f6d8",
+    "accounts/account_summary.csv": "e1471f29168d571eeed8719a6456259603310bd7452c6b1e5c595ee1b2717c12",
+    "baseline/forecasts.csv": "5a28540367b491ffd4259c95445aebba05ba81eeddc7b68bcc357ea5d2e480dd",
+    "data/panels.json.gz": "4f857f2766f03df4ea76cf9f7a3add71dedefd493c5cbdc02d7e6feb22651abb",
+    "generated/endpoint_tests.csv": "97afa31c13baaa4f1c399c5802b3faa7ba4a0d7d50a280f211fe8689f4d78a7b"
+  },
+  "review_outputs_sha256_lf": {
+    "weeks.csv": "55c75942150d822fc70092513c9f5addd8e09e19f4e3d139dbfcc1ccb7e1dd78",
+    "knots.csv": "ead23fc89e75d9f8cacc6d7c344dda189a0ccd166b102af2edb885b7e3f6d8a7",
+    "summary.json": "963fe531ddc7b985f5b7968b84bc197efba93c092957456dd9c847589cbd7ff1"
+  },
+  "source_v22": "636f97499490cabdd584108bbbb4d7087440042a3db946a5ac4f21f0d7c981b1",
+  "original_protocol_and_codes": {
+    "size_check_design.md": "d3dda5d2dae94318be23963304c3b3e346ab46b4346589bbc815eb368539db26",
+    "check_size.py": "d1d2b408c82e22ead6a16ba64e5be03a01a33b653272d32692161cbcec83a590",
+    "check_midpoint.py": "5b717584ad42a9441d934101a58a6cc2465b693d206dc1c623dda7451a5ddc5b",
+    "verify_evidence.py": "d8e651948a68015d046ac9fe06b97a86558a0f1a6f0b2a05701cdcf9be0cf3ae"
+  },
+  "python": "3.12.13",
+  "numpy": "2.5.5"
+}

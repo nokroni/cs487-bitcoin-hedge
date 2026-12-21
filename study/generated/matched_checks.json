@@ -1,0 +1,66 @@
+{
+  "retrospective": true,
+  "both_short_threshold_checks": 246,
+  "tick_crossings": 28,
+  "coverage_changed_dates": [
+    "2022-07-27",
+    "2022-10-12",
+    "2024-01-10",
+    "2024-10-16",
+    "2025-04-02"
+  ],
+  "trade_changed_dates": [
+    "2024-04-24",
+    "2024-05-08",
+    "2024-06-19",
+    "2024-06-26",
+    "2024-07-31",
+    "2024-11-13",
+    "2024-11-27",
+    "2025-01-01",
+    "2025-01-22",
+    "2025-01-29",
+    "2025-04-16",
+    "2025-06-18",
+    "2025-06-25",
+    "2025-07-02",
+    "2025-07-30",
+    "2025-09-03",
+    "2025-09-10",
+    "2025-09-24",
+    "2025-10-08",
+    "2026-01-21",
+    "2026-03-11",
+    "2026-03-25",
+    "2026-04-01",
+    "2026-04-15",
+    "2026-05-06",
+    "2026-07-29",
+    "2026-08-05",
+    "2026-08-26"
+  ],
+  "intersection_count": 0,
+  "active_change_same_sign": 28,
+  "intermediate_changes_cancelled": 8,
+  "fixed_btc_intersection_count": 1,
+  "largest_absolute_risk_difference_date": "2024-11-13",
+  "largest_difference": -104.67740655431317,
+  "mean_omitting_that_date": 0.20135434471496308,
+  "january": [
+    {
+      "day": "2025-01-08",
+      "last_pad": "2029",
+      "trade": "0.032"
+    },
+    {
+      "day": "2025-01-15",
+      "last_pad": "2029",
+      "trade": "0.037"
+    }
+  ],
+  "additional_near_coverage_same_sign": 100,
+  "additional_near_coverage_crossing": [
+    "2023-03-01",
+    "2026-11-25"
+  ]
+}

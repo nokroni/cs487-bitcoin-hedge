@@ -1,0 +1,12 @@
+{
+  "run_id": "cs487_account_objective_replay_20261214_01",
+  "verified_at": "2026-12-15T04:21:03+00:00",
+  "frozen_sha256": "67165d008687e60b35b351a44517e72be68f7c200af33fa63e9d254e6610fc03",
+  "matched_saved_csvs": true,
+  "results": {
+    "account_weeks.csv": "2baa336960640d0473969a799495227e26db87d3c3ec1c90534885746582f6d8",
+    "account_summary.csv": "e1471f29168d571eeed8719a6456259603310bd7452c6b1e5c595ee1b2717c12",
+    "account_verification.json": "68fa4d87a514b851e69430fedf7adb0131f131ccfb7fa8f47a2f9269f235caa7"
+  },
+  "scope": "Two rules, two day-weight radii, two scoring windows, 252 archived weeks. Originally seen in the review."
+}

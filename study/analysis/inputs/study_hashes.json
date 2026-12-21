@@ -1,0 +1,11 @@
+{
+  "sizing01/forecasts/weekly.csv": "7569e6e4db331bb91684c7822434d360a9862cf64c24be90269b55d42b65a00e",
+  "sizing01/weekly.csv": "4da9fb06a8a04be9f7941c654743ba356f8bc2fd1c4531d5883b9508195e0df6",
+  "data01/derived/release_calendar.csv": "2adcd692a17653e0d5b403a63f5bbe577354736cfcebe20fd4a94fd18cc0627a",
+  "data01/derived/weeks.csv": "59f1cdedd8bbe2b676623f8635467e550f7ad33d3470b52c53dad2504372dd59",
+  "data01/derived/closes_hourly.csv": "5a1866f132498102b5652ddba461b7158269a2bc4da464ae6baf67e3b6429964",
+  "sizing01/forecasts/check.py": "3db65b5d61197c7ee31edd58a5e0c34c3bec33c2a380863a85ae27099ec198fe",
+  "horizon01/score.py": "58bfb365e6b503b479b89fa1afe654f4e718be34b99ebb7bb5e3af74a963cdfd",
+  "walkforward01/study.py": "1358e19999bce0630aaaed3ad2eb4412dec73680f65b765a89b8fecde2a1b8ba",
+  "walkforward01/verify.py": "399f43ac3a1b92aadf70fdde45cfbc96142dd1c8c27d5560401fa02646ed8179"
+}

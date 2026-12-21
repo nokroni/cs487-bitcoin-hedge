@@ -1,0 +1,18 @@
+{
+  "id": "cs487_calibrated_last_20261211_01",
+  "parent": "CS487-MARKET-20261211-A",
+  "source": "report/v19/latex-source.zip",
+  "parent_archive_sha256": "4e0afa3d41bfcecad5f0e3ce11b41a8dc65f589f4f03e2649ae845359540132f",
+  "stage": "Specified before running the retrospective matched comparison",
+  "sha256": {
+    "baseline_design.md": "c65e04cca818bd7c6f8f85e4893b3e1d6fe6f7e58827efa1978108ab36f922fa",
+    "calibrated_last.py": "d180429c38dfc7caef2fc658421899d7380a59de1d08e2ef0cc7c45d04632173",
+    "check_calibrated_last.py": "6d264f3e5f027907cc56ca0bb265d1ba92e46dc70db7c98b9af630c460d549c3",
+    "analysis/study.py": "3a42491886d4e9c208c10d5fcfbcd6919aa788db9f2e98fcc1f8f00aee9603c0",
+    "analysis/verify.py": "21c4f760d37c4cb9daa6f0f24ffe214c698bb819c2164554f27fe94b8ba4ec48",
+    "data/panels.json.gz": "4f857f2766f03df4ea76cf9f7a3add71dedefd493c5cbdc02d7e6feb22651abb",
+    "data/forecasts.csv": "b3d19a1cd546721b0a59e0461c32f6b1c205a7d5e04e2963d9d51c0cf950c1e4",
+    "data/weekly.csv": "6a0ca9aea76dafa21b7de8acbadd91338d9fe8049ebcfc8b47cd1500262f6e44",
+    "data/snapshot.json": "7c92258d49eed6fd458f597068c46300021b941ad776aa33875ce4a117f75e42"
+  }
+}

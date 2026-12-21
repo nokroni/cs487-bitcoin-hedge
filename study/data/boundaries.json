@@ -1,0 +1,88 @@
+{
+  "one_eth_joint": {
+    "weeks": 252,
+    "weeks_with_switch": 106,
+    "reversals": 10,
+    "breakpoints": 272
+  },
+  "one_eth_expanded": {
+    "weeks": 252,
+    "weeks_with_switch": 120,
+    "reversals": 11,
+    "breakpoints": 314
+  },
+  "fixed_btc_value_joint": {
+    "weeks": 252,
+    "weeks_with_switch": 128,
+    "reversals": 14,
+    "breakpoints": 330
+  },
+  "fixed_btc_value_expanded": {
+    "weeks": 252,
+    "weeks_with_switch": 142,
+    "reversals": 21,
+    "breakpoints": 383
+  },
+  "equity_joint": {
+    "weeks": 251,
+    "weeks_with_switch": 206,
+    "reversals": 36,
+    "breakpoints": 1403
+  },
+  "equity_expanded": {
+    "weeks": 251,
+    "weeks_with_switch": 224,
+    "reversals": 49,
+    "breakpoints": 1627
+  },
+  "one_eth_widening_0": {
+    "changed": 131,
+    "lower": 42,
+    "covered": 116,
+    "covered_lower": 37,
+    "ties": 0,
+    "higher_worst_eth_or_qqq": 89
+  },
+  "one_eth_widening_1/7": {
+    "changed": 129,
+    "lower": 41,
+    "covered": 115,
+    "covered_lower": 37,
+    "ties": 0,
+    "higher_worst_eth_or_qqq": 88
+  },
+  "fixed_btc_value_widening_0": {
+    "changed": 154,
+    "lower": 50,
+    "covered": 135,
+    "covered_lower": 44,
+    "ties": 0,
+    "higher_worst_eth_or_qqq": 104
+  },
+  "fixed_btc_value_widening_1/7": {
+    "changed": 155,
+    "lower": 49,
+    "covered": 135,
+    "covered_lower": 44,
+    "ties": 0,
+    "higher_worst_eth_or_qqq": 106
+  },
+  "equity_widening_0": {
+    "changed": 231,
+    "lower": 76,
+    "covered": 208,
+    "covered_lower": 71,
+    "ties": 1,
+    "higher_worst_eth_or_qqq": 154
+  },
+  "equity_widening_1/7": {
+    "changed": 229,
+    "lower": 75,
+    "covered": 206,
+    "covered_lower": 70,
+    "ties": 1,
+    "higher_worst_eth_or_qqq": 153
+  },
+  "midpoint_strictly_binding": 0,
+  "widening_checks": 3071
+}

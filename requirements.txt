@@ -1,0 +1,2 @@
+# Only the replay and notebook dependency. See history/README.md for the original protocol.
+numpy>=2.4.6,<3

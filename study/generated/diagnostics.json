@@ -1,0 +1,42 @@
+{
+  "zero_trade": 824.3309111056786,
+  "before": 605.276660439177,
+  "after": 615.3052034166033,
+  "pair_C": 448.61982964686837,
+  "cal_C": 393.96164915790814,
+  "pair_on_wide": 729.6980428514473,
+  "wide_on_wide": 665.1671855432544,
+  "difference": 10.028542977426282,
+  "covered_exceedances": [
+    128,
+    105,
+    91,
+    71,
+    56,
+    45
+  ],
+  "far_endpoint_matches": {
+    "joint": 1512,
+    "expanded": 1512
+  },
+  "same_sign": {
+    "joint": 1488,
+    "expanded": 1476
+  },
+  "changed_by_worst_group": {
+    "('A', 'A', False)": 54,
+    "('AB', 'A', False)": 10,
+    "('C', 'C', True)": 20,
+    "('C', 'A', True)": 21,
+    "('C', 'A', False)": 24
+  },
+  "adverse_end_coverage": 124,
+  "full_coverage": 226,
+  "identical_orders_one_end": 1512,
+  "actual_count_planning_vs_realized": {
+    "(False, False)": 81,
+    "(True, True)": 15,
+    "(False, True)": 26,
+    "(True, False)": 7
+  }
+}

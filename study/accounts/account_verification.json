@@ -1,0 +1,276 @@
+{
+  "orders_checked": 1008,
+  "dates_equal_account_order_invariant": 252,
+  "windows": 2,
+  "market_weights_at_primary": 42,
+  "verification": {
+    "account_comparisons": 20
+  },
+  "descriptive_subgroups": [
+    {
+      "subset": "all",
+      "metric": "worst",
+      "n": 252,
+      "average_rule": 755.3561645219953,
+      "worst_rule": 615.3052034166033,
+      "delta": -140.05096110539196,
+      "lower": 237,
+      "ties": 2,
+      "higher": 13
+    },
+    {
+      "subset": "all",
+      "metric": "average",
+      "n": 252,
+      "average_rule": 413.9101695791797,
+      "worst_rule": 424.7425942333031,
+      "delta": 10.832424654123402,
+      "lower": 33,
+      "ties": 2,
+      "higher": 217
+    },
+    {
+      "subset": "max_trades",
+      "metric": "worst",
+      "n": 129,
+      "average_rule": 1103.88925834522,
+      "worst_rule": 915.3396723045031,
+      "delta": -188.54958604071692,
+      "lower": 115,
+      "ties": 1,
+      "higher": 13
+    },
+    {
+      "subset": "max_trades",
+      "metric": "average",
+      "n": 129,
+      "average_rule": 602.6889251290659,
+      "worst_rule": 615.7499802354771,
+      "delta": 13.061055106411192,
+      "lower": 23,
+      "ties": 1,
+      "higher": 105
+    },
+    {
+      "subset": "max_zero",
+      "metric": "worst",
+      "n": 123,
+      "average_rule": 389.8214563659304,
+      "worst_rule": 300.63490677807425,
+      "delta": -89.1865495878561,
+      "lower": 122,
+      "ties": 1,
+      "higher": 0
+    },
+    {
+      "subset": "max_zero",
+      "metric": "average",
+      "n": 123,
+      "average_rule": 215.92269424637223,
+      "worst_rule": 224.41777476760845,
+      "delta": 8.495080521236206,
+      "lower": 10,
+      "ties": 1,
+      "higher": 112
+    },
+    {
+      "subset": "both_trade",
+      "metric": "worst",
+      "n": 129,
+      "average_rule": 1103.88925834522,
+      "worst_rule": 915.3396723045031,
+      "delta": -188.54958604071692,
+      "lower": 115,
+      "ties": 1,
+      "higher": 13
+    },
+    {
+      "subset": "both_trade",
+      "metric": "average",
+      "n": 129,
+      "average_rule": 602.6889251290659,
+      "worst_rule": 615.7499802354771,
+      "delta": 13.061055106411192,
+      "lower": 23,
+      "ties": 1,
+      "higher": 105
+    },
+    {
+      "subset": "2022",
+      "metric": "worst",
+      "n": 52,
+      "average_rule": 532.3159959185173,
+      "worst_rule": 437.97001776387674,
+      "delta": -94.3459781546406,
+      "lower": 52,
+      "ties": 0,
+      "higher": 0
+    },
+    {
+      "subset": "2022",
+      "metric": "average",
+      "n": 52,
+      "average_rule": 300.44312365345627,
+      "worst_rule": 304.4773814328661,
+      "delta": 4.034257779409833,
+      "lower": 1,
+      "ties": 0,
+      "higher": 51
+    },
+    {
+      "subset": "2023",
+      "metric": "worst",
+      "n": 50,
+      "average_rule": 132.33037120285107,
+      "worst_rule": 103.02224405393599,
+      "delta": -29.30812714891509,
+      "lower": 49,
+      "ties": 1,
+      "higher": 0
+    },
+    {
+      "subset": "2023",
+      "metric": "average",
+      "n": 50,
+      "average_rule": 73.30265625682108,
+      "worst_rule": 75.09778211124438,
+      "delta": 1.795125854423311,
+      "lower": 5,
+      "ties": 1,
+      "higher": 44
+    },
+    {
+      "subset": "2024",
+      "metric": "worst",
+      "n": 52,
+      "average_rule": 1197.5977350579851,
+      "worst_rule": 1012.5049190646166,
+      "delta": -185.09281599336842,
+      "lower": 47,
+      "ties": 1,
+      "higher": 4
+    },
+    {
+      "subset": "2024",
+      "metric": "average",
+      "n": 52,
+      "average_rule": 677.6530078033758,
+      "worst_rule": 698.9838210078823,
+      "delta": 21.33081320450632,
+      "lower": 3,
+      "ties": 1,
+      "higher": 48
+    },
+    {
+      "subset": "2025",
+      "metric": "worst",
+      "n": 51,
+      "average_rule": 1415.7430117424765,
+      "worst_rule": 1166.1212310721617,
+      "delta": -249.6217806703146,
+      "lower": 42,
+      "ties": 0,
+      "higher": 9
+    },
+    {
+      "subset": "2025",
+      "metric": "average",
+      "n": 51,
+      "average_rule": 774.2300568569527,
+      "worst_rule": 793.8507089333835,
+      "delta": 19.620652076430698,
+      "lower": 13,
+      "ties": 0,
+      "higher": 38
+    },
+    {
+      "subset": "2026",
+      "metric": "worst",
+      "n": 47,
+      "average_rule": 459.03887850544345,
+      "worst_rule": 319.33871401117733,
+      "delta": -139.7001644942662,
+      "lower": 47,
+      "ties": 0,
+      "higher": 0
+    },
+    {
+      "subset": "2026",
+      "metric": "average",
+      "n": 47,
+      "average_rule": 219.01059969473127,
+      "worst_rule": 225.8271480576318,
+      "delta": 6.816548362900563,
+      "lower": 11,
+      "ties": 0,
+      "higher": 36
+    }
+  ],
+  "january_8_planning": [
+    {
+      "q": 0.031,
+      "A": 1164.642776450751,
+      "B": 159.9534243860083,
+      "C": 1227.430867230618,
+      "plan_worst": 1227.430867230618,
+      "plan_average": 845.2263204356392,
+      "tick_threshold_shorts": 21607.400762987192
+    },
+    {
+      "q": 0.032,
+      "A": 1192.7238456979808,
+      "B": 155.7722179843429,
+      "C": 1196.979605588173,
+      "plan_worst": 1196.979605588173,
+      "plan_average": 843.1082171624575,
+      "tick_threshold_shorts": 21994.43753331885
+    },
+    {
+      "q": 0.033,
+      "A": 1221.1815606272844,
+      "B": 151.9570089072655,
+      "C": 1166.910835244504,
+      "plan_worst": 1221.1815606272844,
+      "plan_average": 841.3726051880521,
+      "tick_threshold_shorts": 22381.74999087624
+    },
+    {
+      "q": 0.036,
+      "A": 1308.8145795076377,
+      "B": 142.70736562356194,
+      "C": 1078.9994720061547,
+      "plan_worst": 1308.8145795076377,
+      "plan_average": 838.4607170574927,
+      "tick_threshold_shorts": 23545.24778475733
+    },
+    {
+      "q": 0.037,
+      "A": 1338.7788771652367,
+      "B": 140.35614584483687,
+      "C": 1050.4606668575907,
+      "plan_worst": 1338.7788771652367,
+      "plan_average": 838.255070278192,
+      "tick_threshold_shorts": 23933.571330536473
+    },
+    {
+      "q": 0.038,
+      "A": 1369.1198205049093,
+      "B": 138.3709233907,
+      "C": 1022.3043530078027,
+      "plan_worst": 1369.1198205049093,
+      "plan_average": 838.4319147976676,
+      "tick_threshold_shorts": 24322.126699940243
+    }
+  ],
+  "weekly_client_scores_checked": 6048,
+  "source_inputs": {
+    "data/panels.json.gz": "4f857f2766f03df4ea76cf9f7a3add71dedefd493c5cbdc02d7e6feb22651abb",
+    "baseline/forecasts.csv": "5a28540367b491ffd4259c95445aebba05ba81eeddc7b68bcc357ea5d2e480dd",
+    "baseline/weekly.csv": "739247902b33bcd52d2b499de52ef39e11f14cd341da288f2a0108a86339f531",
+    "baseline/paired.csv": "9df91d84dcf074c523d82930c142756efb9efc38d4f764abddf0f1dcdb5ba86b"
+  },
+  "replay_results": {
+    "account_summary.csv": "e1471f29168d571eeed8719a6456259603310bd7452c6b1e5c595ee1b2717c12",
+    "account_weeks.csv": "2baa336960640d0473969a799495227e26db87d3c3ec1c90534885746582f6d8"
+  }
+}

@@ -1,0 +1,4 @@
+# Preserve the archived input bytes used by the study's SHA-256 checks.
+* -text
+*.gz binary
+*.ipynb linguist-documentation=false

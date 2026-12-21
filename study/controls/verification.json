@@ -1,0 +1,27 @@
+{
+  "weeks": 252,
+  "hours_checked": 252,
+  "order_values_checked": 1008,
+  "realized_client_scores_checked": 3024,
+  "january_planning_values_checked": 20,
+  "resampled_intervals_checked": 6,
+  "sampled_range_endpoint_pairs": 3024,
+  "all_short_dates": 246,
+  "crossing_pair_dates": [
+    "2023-02-08",
+    "2023-02-15",
+    "2023-02-22",
+    "2023-03-01"
+  ],
+  "crossing_P_dates": [
+    "2023-02-08",
+    "2023-02-15",
+    "2023-02-22",
+    "2023-03-01",
+    "2026-11-18",
+    "2026-11-25"
+  ],
+  "strict_zero_order_checks": 42,
+  "knots_per_date": 7,
+  "day_weight_transfers_at_primary": 42
+}

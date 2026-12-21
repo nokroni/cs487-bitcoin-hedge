@@ -1,0 +1,12 @@
+{
+  "forecasts_including_warmup": 607,
+  "calibrated_windows": 503,
+  "crypto_forecasts_matching_archive": 252,
+  "signed_grid_orders": 18120,
+  "signed_ticks_scored": 4092840,
+  "future_scores": 36240,
+  "archive_first_day_and_release_pairs": 756,
+  "archive_sizing_orders_and_scores": 1008,
+  "focal_block_intervals": 18,
+  "minimum_relative_optimum_gap": 1.5753048938479493e-06
+}

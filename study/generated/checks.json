@@ -1,0 +1,50 @@
+{
+  "checks": {
+    "far_only_checks": 3024,
+    "one_end_checks": 1512,
+    "changes": 129,
+    "direction_reversals": 33
+  },
+  "count_coverage": {
+    "pair": 10,
+    "adverse": 124,
+    "wider": 226
+  },
+  "planning_exceedances": {
+    "0": 128,
+    "1/14": 105,
+    "1/7": 91,
+    "2/7": 71,
+    "3/7": 56,
+    "6/7": 45
+  },
+  "first_extension_by_coverage": {
+    "(0, 'higher')": 58,
+    "(0, 'lower')": 19,
+    "(0, 'same')": 61,
+    "(1, 'higher')": 30,
+    "(1, 'lower')": 22,
+    "(1, 'same')": 62
+  },
+  "floor_comparisons": 22695,
+  "unequal_and_equal_hedge_checks": 2187,
+  "tie_case": {
+    "minimum": 16,
+    "minimizers": [
+      1,
+      2
+    ],
+    "selected": 1
+  },
+  "asymmetric_case": {
+    "midpoint": 0,
+    "zero_score": 9,
+    "selected": -1,
+    "minimum": 4
+  },
+  "observed_endpoint_classification": {
+    "same_side": 2964,
+    "crossing_zero_no_trade": 60
+  },
+  "synthetic_tick_checks": 4305
+}

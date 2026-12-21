@@ -1,0 +1,162 @@
+{
+  "type": "Post hoc sensitivity of a matched comparison, no new weeks or refitting",
+  "parent": "cs487_calibrated_last_20261211_01",
+  "grid": [
+    "0",
+    "1/14",
+    "1/7",
+    "2/7",
+    "3/7",
+    "6/7"
+  ],
+  "dates": 252,
+  "primary_switches": 28,
+  "coverage_disagreements": 5,
+  "signed_checks": 210,
+  "illustrative_zero_probability": 0.552148010282143,
+  "input_sha256": {
+    "data/panels.json.gz": "4f857f2766f03df4ea76cf9f7a3add71dedefd493c5cbdc02d7e6feb22651abb",
+    "baseline/forecasts.csv": "5a28540367b491ffd4259c95445aebba05ba81eeddc7b68bcc357ea5d2e480dd",
+    "baseline/weekly.csv": "739247902b33bcd52d2b499de52ef39e11f14cd341da288f2a0108a86339f531"
+  },
+  "analysis": [
+    {
+      "date": "2022-07-27",
+      "truth_short": 4630,
+      "covered_by": "P",
+      "far_LP_contracts": [
+        "6284",
+        "6268"
+      ],
+      "signed_checks": 26,
+      "primary_ticks": [
+        0,
+        0
+      ],
+      "examples": {},
+      "overlap": []
+    },
+    {
+      "date": "2022-10-12",
+      "truth_short": 4450,
+      "covered_by": "P",
+      "far_LP_contracts": [
+        "6442",
+        "6442"
+      ],
+      "signed_checks": 26,
+      "primary_ticks": [
+        0,
+        0
+      ],
+      "examples": {},
+      "overlap": []
+    },
+    {
+      "date": "2024-01-10",
+      "truth_short": 11419,
+      "covered_by": "L",
+      "far_LP_contracts": [
+        "11491",
+        "11396071091404407/1000000000000"
+      ],
+      "signed_checks": 74,
+      "primary_ticks": [
+        0,
+        0
+      ],
+      "examples": {
+        "1/28": {
+          "next_buy_ticks": 1,
+          "cutoff_contracts": 11425.374387844582,
+          "LP_ticks": [
+            1,
+            0
+          ]
+        },
+        "1/7": {
+          "next_buy_ticks": 1,
+          "cutoff_contracts": 11800.753101735405,
+          "LP_ticks": [
+            0,
+            0
+          ]
+        }
+      },
+      "overlap": [
+        {
+          "low": "406214350630597603381234098879452095971259/14071774187193213187295776613357534320663690",
+          "high": "699829938972203171/13528364624917927610",
+          "low_closed": true,
+          "high_closed": false,
+          "rounded": "[0.028867, 0.051731)",
+          "LP_ticks": [
+            1,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2024-10-16",
+      "truth_short": 20384,
+      "covered_by": "P",
+      "far_LP_contracts": [
+        "20361",
+        "2038470778052451/100000000000"
+      ],
+      "signed_checks": 44,
+      "primary_ticks": [
+        30,
+        30
+      ],
+      "examples": {
+        "1/7": {
+          "next_buy_ticks": 31,
+          "cutoff_contracts": 20522.445053351912,
+          "LP_ticks": [
+            30,
+            30
+          ]
+        },
+        "47/100": {
+          "next_buy_ticks": 31,
+          "cutoff_contracts": 20377.602787287033,
+          "LP_ticks": [
+            30,
+            31
+          ]
+        }
+      },
+      "overlap": [
+        {
+          "low": "103292247079028031803307831225621707150200/222160414219188899749766543209681766067139",
+          "high": "10493787359602814200/21769253411520753019",
+          "low_closed": false,
+          "high_closed": true,
+          "rounded": "(0.464944, 0.482046]",
+          "LP_ticks": [
+            30,
+            31
+          ]
+        }
+      ]
+    },
+    {
+      "date": "2025-04-02",
+      "truth_short": 17141,
+      "covered_by": "P",
+      "far_LP_contracts": [
+        "20473",
+        "20473"
+      ],
+      "signed_checks": 40,
+      "primary_ticks": [
+        36,
+        36
+      ],
+      "examples": {},
+      "overlap": []
+    }
+  ]
+}

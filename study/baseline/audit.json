@@ -1,0 +1,9 @@
+{
+  "weeks": 252,
+  "calibration_rows": 13104,
+  "signed_optima": 9072,
+  "realized_scores": 18144,
+  "paired_rows": 432,
+  "pooled_risk_intervals": 24,
+  "coverage_and_width_intervals": 2
+}

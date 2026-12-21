@@ -1,0 +1,14 @@
+{
+  "run_id": "cs487_order_size_endpoints_20261215_01",
+  "verified_at": "2026-12-15T05:11:34+00:00",
+  "frozen_sha256": "0b095723e35417760dd221493a045257b332b5bcbe863b0ab2d5208d4d36525e",
+  "matched_all_review_outputs_after_lf_normalization": true,
+  "results": {
+    "january.json": "099100fdb864a98dc16f5045e022326c01e31126ae7646d9922931fa753c460d",
+    "knots.csv": "ead23fc89e75d9f8cacc6d7c344dda189a0ccd166b102af2edb885b7e3f6d8a7",
+    "summary.json": "963fe531ddc7b985f5b7968b84bc197efba93c092957456dd9c847589cbd7ff1",
+    "verification.json": "d19a5b80294b533a8cdb8c4563a650a97bd5808d169bab2a41a7c77fdb575266",
+    "weeks.csv": "55c75942150d822fc70092513c9f5addd8e09e19f4e3d139dbfcc1ccb7e1dd78"
+  },
+  "scope": "Same 252 archived decisions. The half-tick comparator is retrospective. All-radius proof applies to the one-ETH pair and P, each versus its own far endpoint."
+}

@@ -1,0 +1,24 @@
+{
+  "run_id": "cs487_account_objective_replay_20261214_01",
+  "prior_study": "cs487_calibrated_last_20261211_01",
+  "frozen_at": "2026-12-15T04:20:45+00:00",
+  "scope": "Retrospective verification of an already observed comparison. No new weeks or tuning.",
+  "sha256": {
+    "account_design.md": "3531619325117d85e7ea8d0ccef4c4b03d9a54c2bb5d67b54bf2c465b8fddf08",
+    "account_compare.py": "7b6f92f70c3db80ddb20bc37a644ca34dace2ffd5f6278d0180725896f24171c",
+    "check_account_compare.py": "a7733e3d3a62b1a9bb5798ba5a9cd13b1fb6db1a0df4bc122a48a9f45735775a",
+    "baseline_freeze.json": "f17d4d8ac04dc0ce2ea0f8d474ef44ee78850d960c43edf481a842b9d74e1395",
+    "run_receipt.json": "bfb82a341bc2a9872836a5be516e8c7f79b8cf186cdcdadfae7d20644e185540",
+    "data/panels.json.gz": "4f857f2766f03df4ea76cf9f7a3add71dedefd493c5cbdc02d7e6feb22651abb",
+    "baseline/forecasts.csv": "5a28540367b491ffd4259c95445aebba05ba81eeddc7b68bcc357ea5d2e480dd",
+    "baseline/weekly.csv": "739247902b33bcd52d2b499de52ef39e11f14cd341da288f2a0108a86339f531",
+    "baseline/paired.csv": "9df91d84dcf074c523d82930c142756efb9efc38d4f764abddf0f1dcdb5ba86b"
+  },
+  "prior_comparison_sha256": {
+    "account_weeks.csv": "2baa336960640d0473969a799495227e26db87d3c3ec1c90534885746582f6d8",
+    "account_summary.csv": "e1471f29168d571eeed8719a6456259603310bd7452c6b1e5c595ee1b2717c12"
+  },
+  "source_v21": "72a2911057f3408c61e6a7f8b52edf912435721d6d4caa7c2fe6c00ebf56f639",
+  "python": "3.12.13",
+  "numpy": "2.5.5"
+}
