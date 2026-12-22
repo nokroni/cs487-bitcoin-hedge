@@ -4,7 +4,9 @@ CS 487/687, Fall 2026 · Code and reproducible evidence for the six-page course 
 
 Three hypothetical clients authorize the same signed Bitcoin trade. One owns one ETH, one owes one ETH, and the third tracks a small share of leveraged funds' net Bitcoin futures position. The desk trades before the latest count is public. The question is when an additional forecast can change the decision and how that change affects realized risk.
 
-**Start with the [executed Jupyter notebook](cs487_hedge.ipynb).** It works through January 8, 2025 from the public long and short counts to the fitted ridge correction, calibrated position range, 0.032 BTC group order and later risk. It compares January 15 with January 8, reconstructs the two order changes on November 13, 2024 and recalculates paired intervals for the 252-week replay. GitHub displays the saved outputs without running Python.
+**Why take the maximum first?** The accounts are separate. Lower risk for one client cannot offset greater exposure for another. The desk prioritizes the most exposed client in each week. We average those weekly maxima so each Wednesday counts once, even when the time to publication varies. Reporting the mean across all three clients makes the trade-off visible.
+
+**Start with the [executed Jupyter notebook](cs487_hedge.ipynb).** It works through January 8, 2025 from the public long and short counts to the fitted ridge correction, calibrated position range, 0.032 BTC group order and later risk. Section 3 scores the January 8 trades using both measures. Section 5 calculates both averages from the three client scores each week. The notebook also compares January 15 with January 8, reconstructs the two order changes on November 13, 2024 and recalculates paired intervals for the 252-week replay. GitHub displays the saved outputs without running Python.
 
 ## Run offline
 
